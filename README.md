@@ -24,7 +24,7 @@
 
 <table>
 <tr>
-<td width="220" align="center" valign="middle"><h3>20</h3><p><sub><a href="https://github.com/raphael0002?tab=repositories">Repositories</a></sub></p></td>
+<td width="220" align="center" valign="middle"><h3>21</h3><p><sub><a href="https://github.com/raphael0002?tab=repositories">Repositories</a></sub></p></td>
 <td width="220" align="center" valign="middle"><h3>1</h3><p><sub><a href="https://github.com/raphael0002?tab=repositories">Stars earned</a></sub></p></td>
 <td width="220" align="center" valign="middle"><h3>2</h3><p><sub><a href="https://github.com/raphael0002?tab=followers">Followers</a></sub></p></td>
 <td width="220" align="center" valign="middle"><h3>3</h3><p><sub><a href="https://github.com/raphael0002">Years active</a></sub></p></td>
@@ -100,8 +100,8 @@
 
 <h3 align="center">Code &amp; consistency</h3>
 
-<p align="center"><strong>263 contributions</strong> over the past year</p>
-<p align="center"><sub>259 commits &nbsp; &middot; &nbsp; 0 pull requests &nbsp; &middot; &nbsp; 0 issues &nbsp; &middot; &nbsp; 0 reviews</sub></p>
+<p align="center"><strong>328 contributions</strong> over the past year</p>
+<p align="center"><sub>322 commits &nbsp; &middot; &nbsp; 1 pull requests &nbsp; &middot; &nbsp; 0 issues &nbsp; &middot; &nbsp; 0 reviews</sub></p>
 
 <p align="center">
 <picture>
@@ -114,11 +114,11 @@
 <br>
 
 <h3 align="center">Languages in my repositories</h3>
-<p><img src="./assets/profile/languages.svg" width="100%" height="10" alt="TypeScript 52.8%, JavaScript 31.6%, Dart 11.6%, CSS 1.8%, C++ 0.8%, Other 1.4%"></p>
-<p align="center"><sub><strong>TypeScript</strong> 52.8% &nbsp; &middot; &nbsp; <strong>JavaScript</strong> 31.6% &nbsp; &middot; &nbsp; <strong>Dart</strong> 11.6% &nbsp; &middot; &nbsp; <strong>CSS</strong> 1.8% &nbsp; &middot; &nbsp; <strong>C++</strong> 0.8% &nbsp; &middot; &nbsp; <strong>Other</strong> 1.4%</sub></p>
+<p><img src="./assets/profile/languages.svg" width="100%" height="10" alt="Rust 36.4%, TypeScript 30.6%, JavaScript 18.6%, Dart 6.7%, HTML 2.9%, Other 4.7%"></p>
+<p align="center"><sub><strong>Rust</strong> 36.4% &nbsp; &middot; &nbsp; <strong>TypeScript</strong> 30.6% &nbsp; &middot; &nbsp; <strong>JavaScript</strong> 18.6% &nbsp; &middot; &nbsp; <strong>Dart</strong> 6.7% &nbsp; &middot; &nbsp; <strong>HTML</strong> 2.9% &nbsp; &middot; &nbsp; <strong>Other</strong> 4.7%</sub></p>
 <p align="center"><sub>Code size across 20 recently updated public repositories, excluding forks.</sub></p>
 
 <hr>
-<p align="center"><sub>Profile data refreshed 2026-12-10 UTC &middot; Stars exclude forks.</sub></p>
+<p align="center"><sub>Profile data refreshed 2026-12-11 UTC &middot; Stars exclude forks.</sub></p>
 
 <!-- PROFILE:END -->
